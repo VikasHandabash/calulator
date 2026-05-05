@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internal Marks Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Internal Marks Calculator</h1>
+
+<div class="toggle-buttons">
+    <button onclick="showTheory()">Theory</button>
+    <button onclick="showHybrid()">Hybrid</button>
+</div>
+
+<!-- THEORY -->
+<div class="container" id="theory">
+
+<h2>Theory (40 Marks)</h2>
+
+<input id="assignment" placeholder="Assignment (10)">
+<input id="attendance" placeholder="Attendance (2)">
+<input id="mst1" placeholder="MST-1 (20)">
+<input id="mst2" placeholder="MST-2 (20)">
+<input id="quiz" placeholder="Quiz (4)">
+<input id="surprise" placeholder="Surprise (12)">
+
+<button onclick="calcTheory()">Calculate</button>
+
+<h3 id="theoryResult"></h3>
+
+</div>
+
+<!-- HYBRID -->
+<div class="container hidden" id="hybrid">
+
+<h2>Hybrid (70 Marks)</h2>
+
+<input id="practical_eval" placeholder="Practical Eval (40)">
+<input id="attendance_h" placeholder="Attendance (2)">
+<input id="surprise_h" placeholder="Surprise (12)">
+<input id="practical_mst" placeholder="Practical MST (10)">
+
+<h4>Worksheets</h4>
+<div id="worksheets"></div>
+
+<input id="quiz_h" placeholder="Quiz (4)">
+<input id="assignment_h" placeholder="Assignment (10)">
+<input id="mst1_h" placeholder="MST-1 (20)">
+<input id="mst2_h" placeholder="MST-2 (20)">
+
+<button onclick="calcHybrid()">Calculate</button>
+
+<h3 id="hybridResult"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
